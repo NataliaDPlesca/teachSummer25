@@ -1,0 +1,16 @@
+@keyframes logo_animate {
+    0%{
+        transform: rotate(-25deg);
+    }
+    50%{
+        transform: rotate(25deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+.vvedenie .portret{
+    animation-name: logo_animate;
+    animation-iteration-count: 2;
+    animation-duration: 5s;
+}

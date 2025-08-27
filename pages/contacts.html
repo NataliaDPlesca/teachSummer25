@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Портфолио | Контактные данные</title>
+        <link rel="icon" href="../images/icon.png" />
+        <meta name="description" content="Мой портфолио" /> 
+        <meta name="keywords" content="Преподавание, технологии" /> 
+        <meta name="author" content="Наталья" /> 
+        <link rel="stylesheet" href="../css/styles.css" />
+        <link rel="stylesheet" href="../css/form_styles.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        <script src="https://kit.fontawesome.com/c11ba349a7.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <main>
+            <header class="head_page">
+                <div class="second_main">
+                    <nav class="second">
+                        <a href="../index.html"><img src="../images/teaching.png" alt="Logo" class="logo" id="up" /></a>
+                        <a href="about.html" class="a_nav">Представление преподавателя</a>
+                        <a href="activity.html" class="a_nav">Основная деятельность</a>
+                        <a href="contacts.html" class="a_nav">Контактные данные</a>
+                    </nav>
+                </div>
+            </header>
+            <div class="contacts" id="contacts">
+                <div class="wrap2">
+                    <h2>Мои контакты</h2>
+                    <p>Можете со мной связаться написав на 
+                        <a href="mailto:nataliaDplesca@gmail.com" title="Email"><i class="fa-solid fa-envelope animate__animated animate__heartBeat animate__infinite infinite"></i></a>
+                    или позвонить по
+                        <a href="tel:+37379998877" title="Telefon"><i class="fa-solid fa-phone-volume animate__animated animate__heartBeat animate__infinite infinite"></i></a> 
+                    </p>
+                </div>
+            </div>
+            <div class="container_contacts">
+                <div class="form">
+                    <h3>Напишите мне сообщение...</h3>
+                    <form>
+                        <label>Ваше имя:
+                            <input type="text" />
+                        </label>
+                        <label>Ваш номер телефона:
+                            <input type="text" />
+                        </label>
+                        <label>Ваш номер электронный адрес:
+                            <input type="email" required />
+                        </label>
+                        <textarea placeholder="Напишите тут ваше сообщение..." required></textarea>
+                        <input type="submit" value="Передать сообщение" />
+                    </form>
+                </div>
+                <div class="my_map">
+                    <h3>Где меня можно найти</h3>
+                    <div class="my_frame">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d43519.840536023774!2d28.789440066496102!3d47.0208006476568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97c2d03e2c6b1%3A0xd8e8b74ac8c3ef7b!2sState%20University%20of%20Moldova!5e0!3m2!1sen!2s!4v1755497878063!5m2!1sen!2s" title="Карта госс.университета"></iframe>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <p>Права &copy; НП, <span id="year"></span></p>
+                <p>Можете следить за моей деятельностью и в социальных сетях </p>
+                <p>
+                    <a href="https://www.facebook.com/natalia.plescadragancea" rel="noopener" target="_blank"><img src="../images/social/facebook.png" alt="Facebook" class="animate__animated animate__pulse animate__infinite infinite" /></a>
+                    <a href="https://www.instagram.com/natalia_plesca_dragancea/" rel="noopener" target="_blank"><img src="../images/social/instagram.png" alt="Instagram" class="animate__animated animate__pulse animate__infinite infinite" /></a>
+            </footer>
+        </main>
+        <script src="../js/year.js"></script>
+    </body>
+</html>

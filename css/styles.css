@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+*{box-sizing: border-box;}
+html{
+    padding:0;
+    margin:0;
+}
+body{
+    background-image: url("../images/stars.gif");
+    font-size: 1.2em; /* 1em=16px */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(60, 60, 60);
+    padding: 0;
+    margin: 0;
+}
+main{
+    margin: 10px auto;
+    background-color: white;
+    padding:0;
+    width: 80%;
+    filter:drop-shadow(10px 10px 10px black);
+}
+h1{
+    text-align: center;
+    color: rgb(211, 247, 8); 
+    text-shadow: 3px 3px 3px black;
+    letter-spacing: 2px;
+    font-family: "Libre Baskerville", serif;
+}
+h2{
+    color: #55aadd; 
+    text-shadow: 2px 2px 2px black;
+    font-family: "Libre Baskerville", serif;
+}
+p{
+    text-align: justify;
+    line-height: 1.5;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: rgb(60, 60, 60);
+}
+ol{
+    list-style-type:decimal;
+    line-height: 1.5;
+    font-family: "Roboto", sans-serif;
+}
+ul{
+    list-style-type: lower-greek;
+    line-height: 1.5;
+    font-family: "Roboto", sans-serif;
+}
+ul li, ol li {
+    text-align: justify;
+}
+dl{
+    line-height: 1.5;
+    font-family: "Roboto", sans-serif;
+}
+dl dt{
+    color: rgb(220, 255, 10);
+}
+dl dt strong{
+    background-color: rgb(59, 58, 58);
+    padding: 7px;
+    border-radius: 7px;
+}
+.vvedenie, .content, .scope{
+    padding: 10px 20px;
+}
+header{
+    margin:0;
+    padding:0;
+    width: 100%;
+}
+.null{
+    width: 100%;
+    height: 400px;
+    background-image: url("../images/img1.jpg");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0 auto;
+}
+.wrap{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background-image: linear-gradient(rgba(0,0,0,1), rgba(0,0,0,0.3));
+}
+.second_main{
+    width: 100%;
+    height: auto;
+    background-image: linear-gradient(rgba(0,0,0,1), rgba(0,0,0,0.3));
+}
+.second{
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0,0,0,1), rgba(0,0,0,0.3));
+}
+.head_page{
+    height: auto;
+    background-image: linear-gradient(rgba(0,0,0,1), rgba(0,0,0,0.5));
+}
+.wrap h1{
+    position: absolute;
+    left: 3%;
+    bottom: 5%;
+}
+::selection{
+    background-color: rgb(220, 255, 10);
+    color: rgb(59, 58, 58);
+}
+ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+} 
+ul li {  
+    padding-left: 16px;  
+} 
+
+/* Добавила новый контент для элементов списка в виде изображения. Можно и "✅"*/
+ul li::before { 
+    content: "📌";  
+    font-size: 1.5em; 
+    padding-right: 8px; 
+    color: rgb(160, 188, 3);
+} 
+.portret{
+    width: 170px;
+    height: auto;
+    padding: 15px;
+    filter:drop-shadow(10px 10px 10px black);
+    border-radius: 5%;
+    float: left;
+    margin-right: 20px;
+}
+.vvedenie p{
+    padding: 15px;
+}
+.null2{
+    clear: both;
+}
+.tech{
+    /*width: 170px;*/
+    filter:drop-shadow(15px 11px 10px black);
+}
+.teach{
+    width: 150px;
+}
+tr, th, td{
+    border: 2px dotted rgb(160, 188, 3);
+}
+table, tr, th, td{
+    border-collapse: collapse;
+}
+table{
+    width: 100%;
+    margin: 10px auto;
+    filter:drop-shadow(1px 1px 1px black);
+}
+caption{
+    color: rgb(160, 188, 3);
+    font-weight: bold;
+    text-align: right;
+    margin-bottom: 10px;
+}
+th, td{
+    padding: 7px;
+}
+table tr:first-child, table tr:last-child{
+    color: rgb(60, 60, 60);
+    background-color: whitesmoke;
+}
+table tr:last-child{
+    font-weight: bold;
+    text-align: right;
+}
+table th{
+    border: none;
+}
+nav{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s;
+}
+nav a.a_nav:link{
+    color: whitesmoke;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    transition: all 1s;
+}
+nav a.a_nav:visited{
+    color: rgb(160, 188, 3);
+}
+nav a.a_nav:hover{
+    border-bottom: 2px solid rgb(160, 188, 3);
+}
+nav a.a_nav:active{
+    color: tomato;
+}
+.contacts a:link, .contacts a:visited{
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 1s;
+}
+.contacts{
+    width: 100%;
+    height: 300px;
+    background-image: url("../images/letter.jpg");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+    filter: sepia(30%);
+}
+.wrap2{
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    opacity: 0;
+    transition: all 1s;
+}
+.wrap2 h2{
+    text-align: center;
+}
+.wrap2 p{
+    text-align: center;
+    color: white;
+}
+.wrap2:hover{
+    background-color:rgba(0, 0, 0, 0.7);
+    opacity: 0.9;
+}
+footer{
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,1));
+    padding: 10px;
+    margin-top: 20px;
+}
+footer p{
+    text-align: center;
+    color: white;
+}
+footer img{
+    filter:drop-shadow(3px 3px 3px rgb(179, 179, 179));
+    vertical-align: center;
+    transition: all 1s;
+}
+footer img:hover{
+    filter: drop-shadow(7px 7px 7px rgb(154, 146, 146));
+    transform: scale(1.25, 1.25);
+}
+.contacts p i{
+    color: #55aadd;
+    font-size: 1.3em;
+    padding: 5px;
+    transition: all 1s;
+}
+.contacts p i:hover{
+    color: #066aa8;
+    transform: scale(1.2, 1.2);
+}
+.logo{
+    width: 110px;
+    height: auto;
+    transition: all 1s;
+}
+.logo:hover{
+    filter: drop-shadow(11px 11px 11px whitesmoke);
+
+}
+.my_up{
+    font-size: 1.5em;
+    color: rgb(220, 255, 10);
+    border: 3px dotted rgb(220, 255, 10);
+    padding: 10px 15px;
+    border-radius: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    filter: drop-shadow(10px 10px 10px black);
+    position:fixed;
+    bottom: 3%;
+    right: 1%;
+    transition: all 1s;
+}
+.my_up:hover{
+    transform: scale(1.1,1.1);
+    color: black;
+    border: 3px dotted black;
+    background-color: tomato;
+}
+.my_bold{
+    font-weight: bold;
+}
+.gallery, .gallery2{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    /*забыли указать что надо сдвигать содержимое вниз - когда не помещается*/
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.gallery .activity{
+    width: 90%;
+    filter:drop-shadow(10px 10px 10px black);
+    margin: 17px auto;
+    transition: all 1s;
+}
+.gallery2 img{
+    width: 70%;
+    filter:drop-shadow(10px 10px 10px black);
+    margin: 20px auto;
+    transition: all 1s;
+}
+
+@media screen and (min-width: 790px) {
+    .gallery .activity {
+        width: 45%;
+    }
+    .gallery2 img{
+        width: 42%;
+    }
+}
+@media screen and (min-width: 1210px) {
+    nav{
+        flex-direction: row;
+    }
+    .wrap h1{
+        left: 27%;
+    }
+    .gallery .activity {
+        width: 23%;
+    }
+    table{
+        width: 75%;
+    }
+}
+@media screen and (min-width: 1210px) {
+    .gallery2 img{
+        width: 17%;
+    }
+}
